@@ -1,0 +1,45 @@
+:root {
+  --size-line: 10px;
+  --line-color: blue;
+  --conf-solid: solid;
+}
+
+header h1 {
+  text-align: center;
+  margin: 0 auto;
+}
+
+table {
+  border-collapse: collapse;
+  margin-top: 20%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+td {
+  width: 50px;
+  height: 50px;
+}
+
+#line1 {
+  border-bottom: var(--size-line) var(--conf-solid) var(--line-color);
+
+  border-right: var(--size-line) var(--conf-solid) var(--line-color);
+  padding: 0;
+}
+
+#line1_1 {
+  border-bottom: var(--size-line) var(--conf-solid) var(--line-color);
+  padding: 0;
+}
+
+#line2 {
+  border-bottom: var(--size-line) var(--conf-solid) var(--line-color);
+  border-right: var(--size-line) var(--conf-solid) var(--line-color);
+  padding: 0;
+}
+
+#line2_1 {
+  border-right: var(--size-line) var(--conf-solid) var(--line-color);
+  padding: 0;
+}
